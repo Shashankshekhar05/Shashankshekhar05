@@ -116,9 +116,9 @@ flowchart LR
 **Hiring?** I'm looking for AI engineer, voice AI, agentic AI or Python backend roles, remote or onsite.
 **Have a project?** I take freelance work on voice agents, RAG systems, CRM integrations and AI backends.
 
-📧 [radiant.shashankshekhar@gmail.com]
+📧 [Email](radiant.shashankshekhar@gmail.com)
 💼 [LinkedIn](http://linkedin.com/in/shashankshekhar05)
-🌐 [Portfolio](https://shashank-ai-essence.lovable.app)
+🌐 [Portfolio](https://shashank-ai-nine.vercel.app/)
 
 I usually reply within a day.
 
